@@ -1,4 +1,4 @@
-# RPG CODE QUEST 🎮
+# CODE QUEST 🎮
 
 A gamified coding education platform that combines 8-bit pixel art aesthetics with modern web development. Learn HTML, CSS, and JavaScript through an immersive RPG experience!
 
