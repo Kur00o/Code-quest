@@ -1,0 +1,423 @@
+.quest-challenge-page {
+  min-height: 100vh;
+  background: var(--dark-bg);
+}
+
+.challenge-container {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.challenge-header {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.challenge-title-section {
+  flex: 1;
+  min-width: 300px;
+}
+
+.challenge-title {
+  font-size: 20px;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.challenge-progress {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.progress-text {
+  font-size: 10px;
+  color: var(--text-dim);
+}
+
+.progress-bar-mini {
+  width: 100%;
+  height: 12px;
+  background: var(--dark-bg);
+  border: 2px solid var(--purple);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.5s ease-out;
+}
+
+.challenge-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.challenge-layout {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 20px;
+  min-height: calc(100vh - 250px);
+}
+
+.instructions-panel,
+.editor-panel {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.instructions-panel {
+  padding: 20px;
+  overflow-y: auto;
+  max-height: calc(100vh - 250px);
+}
+
+.panel-title {
+  font-size: 14px;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-icon {
+  font-size: 20px;
+}
+
+.instructions-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.instruction-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.instruction-step {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: var(--dark-bg);
+  border-left: 3px solid var(--blue);
+}
+
+.step-number {
+  width: 24px;
+  height: 24px;
+  background: var(--blue);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.step-text {
+  font-size: 10px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.test-results {
+  border-top: 2px solid var(--purple);
+  padding-top: 20px;
+}
+
+.results-title {
+  font-size: 12px;
+  color: var(--mint);
+  margin-bottom: 12px;
+}
+
+.test-result {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+  background: var(--dark-bg);
+  border-left: 3px solid var(--text-dim);
+}
+
+.test-result.passed {
+  border-left-color: var(--mint);
+}
+
+.test-result.failed {
+  border-left-color: #FF6B6B;
+}
+
+.test-icon {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.test-result.passed .test-icon {
+  color: var(--mint);
+}
+
+.test-result.failed .test-icon {
+  color: #FF6B6B;
+}
+
+.test-info {
+  flex: 1;
+}
+
+.test-name {
+  font-size: 10px;
+  color: var(--text-light);
+  margin-bottom: 4px;
+}
+
+.test-hint {
+  font-size: 8px;
+  color: var(--text-dim);
+  line-height: 1.4;
+}
+
+.editor-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-header {
+  padding: 15px 20px;
+  background: var(--dark-bg);
+  border-bottom: 2px solid var(--purple);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.editor-title {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.editor-controls {
+  display: flex;
+  gap: 10px;
+}
+
+.control-button {
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+  padding: 8px 16px;
+  background: var(--purple);
+  color: white;
+  border: 2px solid var(--blue);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.control-button:hover {
+  background: var(--blue);
+  transform: translateY(-2px);
+}
+
+.control-button.submit {
+  background: var(--mint);
+  border-color: var(--mint);
+  color: var(--dark-bg);
+}
+
+.control-button.submit:hover {
+  background: #33E9B3;
+}
+
+.editor-wrapper {
+  flex: 1;
+  min-height: 400px;
+}
+
+.preview-section {
+  border-top: 2px solid var(--purple);
+}
+
+.preview-header {
+  padding: 10px 20px;
+  background: var(--dark-bg);
+  font-size: 10px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.preview-frame {
+  height: 300px;
+  background: white;
+  position: relative;
+}
+
+.preview-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.preview-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 12px;
+  color: var(--text-dim);
+  background: var(--dark-bg);
+}
+
+/* Modals */
+.hint-modal,
+.ai-mentor-modal,
+.give-up-modal {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  padding: 30px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+.modal-title {
+  font-size: 18px;
+  color: var(--gold);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.hint-text,
+.modal-text {
+  font-size: 11px;
+  color: var(--text-light);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ai-mentor-modal {
+  max-width: 700px;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.ai-chat {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 20px;
+  padding: 15px;
+  background: var(--dark-bg);
+  border: 2px solid var(--purple);
+  max-height: 400px;
+}
+
+.ai-message {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+  align-items: flex-start;
+}
+
+.ai-message.user {
+  flex-direction: row-reverse;
+}
+
+.message-avatar {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.message-text {
+  font-size: 10px;
+  color: var(--text-light);
+  line-height: 1.6;
+  padding: 10px;
+  background: var(--dark-panel);
+  border: 2px solid var(--purple);
+  border-radius: 4px;
+  max-width: 80%;
+}
+
+.ai-message.user .message-text {
+  background: var(--purple);
+  border-color: var(--blue);
+}
+
+.ai-input-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ai-input {
+  flex: 1;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 10px;
+  padding: 10px;
+  background: var(--dark-bg);
+  border: 2px solid var(--purple);
+  color: var(--text-light);
+}
+
+.ai-input:focus {
+  outline: none;
+  border-color: var(--blue);
+}
+
+@media (max-width: 1200px) {
+  .challenge-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .instructions-panel {
+    max-height: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .challenge-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .challenge-actions {
+    justify-content: stretch;
+  }
+
+  .challenge-actions button {
+    flex: 1;
+  }
+
+  .challenge-title {
+    font-size: 16px;
+  }
+
+  .editor-controls {
+    flex-direction: column;
+  }
+
+  .control-button {
+    width: 100%;
+  }
+}

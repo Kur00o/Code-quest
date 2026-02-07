@@ -1,0 +1,166 @@
+.quest-map-page {
+  min-height: 100vh;
+  background: var(--dark-bg);
+}
+
+.quest-map-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.map-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.map-title {
+  font-size: 36px;
+  color: var(--gold);
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+  margin-bottom: 10px;
+}
+
+.map-subtitle {
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+.quest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.quest-card {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  padding: 25px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.quest-card:hover {
+  border-color: var(--blue);
+  box-shadow: 0 12px 40px rgba(0, 184, 212, 0.3);
+}
+
+.quest-card.locked {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(100%);
+}
+
+.quest-card.locked:hover {
+  border-color: var(--purple);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.quest-card.completed {
+  border-color: var(--mint);
+  background: rgba(0, 217, 163, 0.05);
+}
+
+.lock-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 32px;
+  z-index: 2;
+}
+
+.complete-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 40px;
+  height: 40px;
+  background: var(--mint);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: var(--dark-bg);
+  font-weight: bold;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(0, 217, 163, 0.5);
+}
+
+.quest-card-thumbnail {
+  width: 100%;
+  height: 120px;
+  background: var(--dark-bg);
+  border: 3px solid var(--blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 64px;
+  margin-bottom: 20px;
+}
+
+.quest-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quest-card-title {
+  font-size: 16px;
+  color: var(--gold);
+}
+
+.quest-card-description {
+  font-size: 10px;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+.quest-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+}
+
+.quest-card-difficulty {
+  color: var(--gold);
+}
+
+.quest-card-xp {
+  color: var(--mint);
+}
+
+.quest-card-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.quest-tag {
+  font-size: 8px;
+  padding: 4px 8px;
+  background: var(--purple);
+  border: 1px solid var(--blue);
+  color: var(--text-light);
+}
+
+.quest-prerequisites {
+  font-size: 8px;
+  color: var(--text-dim);
+  padding: 8px;
+  background: var(--dark-bg);
+  border-left: 3px solid var(--purple);
+}
+
+@media (max-width: 768px) {
+  .quest-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-title {
+    font-size: 24px;
+  }
+}

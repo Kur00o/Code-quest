@@ -1,0 +1,141 @@
+╔═══════════════════════════════════════════════════════════════╗
+║                                                               ║
+║              🎮 RPG CODE QUEST - START HERE 🎮               ║
+║                                                               ║
+║         A Gamified Coding Education Platform                  ║
+║         Learn HTML, CSS & JavaScript Through RPG Adventure    ║
+║                                                               ║
+╚═══════════════════════════════════════════════════════════════╝
+
+📋 QUICK START (3 Steps)
+═══════════════════════════════════════════════════════════════
+
+1️⃣  INSTALL DEPENDENCIES
+   Open terminal/command prompt in this folder and run:
+   
+   npm install
+   
+   (This takes 2-3 minutes)
+
+2️⃣  START THE SERVER
+   
+   npm run dev
+   
+   (Server starts in ~5 seconds)
+
+3️⃣  OPEN IN BROWSER
+   
+   Navigate to: http://localhost:5173
+   
+   Click "Load Demo" for instant access!
+
+═══════════════════════════════════════════════════════════════
+
+📁 IMPORTANT FILES
+═══════════════════════════════════════════════════════════════
+
+📖 README.md          - Full documentation
+🚀 SETUP.md           - Detailed installation guide  
+🎯 DEMO_GUIDE.md      - 5-minute demo walkthrough for judges
+📊 PROJECT_SUMMARY.md - Complete project overview
+💻 start.bat          - Windows quick start script
+
+═══════════════════════════════════════════════════════════════
+
+✨ WHAT YOU'LL GET
+═══════════════════════════════════════════════════════════════
+
+✅ Fully functional code editor (Monaco/VS Code)
+✅ 5 complete coding quests (HTML, CSS, JavaScript)
+✅ Real-time code preview and testing
+✅ XP system with leveling and achievements
+✅ 8-bit retro gaming aesthetic
+✅ Smooth animations and sound effects
+✅ Persistent user progress
+✅ Leaderboard and profile system
+
+═══════════════════════════════════════════════════════════════
+
+🎮 DEMO ACCOUNT
+═══════════════════════════════════════════════════════════════
+
+Username: PixelWarrior
+Level: 5
+XP: 850 / 1000
+Completed: 2 quests
+Streak: 7 days 🔥
+
+Just click "Load Demo" on the login screen!
+
+═══════════════════════════════════════════════════════════════
+
+⚡ SYSTEM REQUIREMENTS
+═══════════════════════════════════════════════════════════════
+
+✅ Node.js 16+ (Download: https://nodejs.org)
+✅ Modern browser (Chrome, Firefox, Edge, Safari)
+✅ Screen: 1024x768 minimum (1920x1080 recommended)
+✅ Internet connection (for Monaco Editor CDN)
+
+═══════════════════════════════════════════════════════════════
+
+🔧 TROUBLESHOOTING
+═══════════════════════════════════════════════════════════════
+
+❌ "npm: command not found"
+   → Install Node.js from https://nodejs.org
+
+❌ Port already in use
+   → Vite will use next available port (5174, 5175, etc.)
+
+❌ Blank screen
+   → Check browser console (F12)
+   → Try hard refresh (Ctrl+Shift+R)
+
+❌ Monaco Editor not loading
+   → Check internet connection
+   → Disable browser extensions
+
+═══════════════════════════════════════════════════════════════
+
+🎯 5-MINUTE DEMO FLOW
+═══════════════════════════════════════════════════════════════
+
+1. Click "Load Demo" on login
+2. Explore Dashboard (see stats, village, quests)
+3. Go to Quest Map → Select "JavaScript Mountain"
+4. Click "Begin Quest"
+5. Write code in Monaco Editor
+6. Click "Run" to preview
+7. Click "Submit" to test
+8. Watch XP animation and level-up!
+9. Check Profile for achievements
+10. View Leaderboard rankings
+
+═══════════════════════════════════════════════════════════════
+
+📞 SUPPORT
+═══════════════════════════════════════════════════════════════
+
+For detailed help, check:
+- SETUP.md for installation issues
+- DEMO_GUIDE.md for feature walkthrough
+- README.md for complete documentation
+
+═══════════════════════════════════════════════════════════════
+
+🚀 READY TO START?
+═══════════════════════════════════════════════════════════════
+
+Open terminal in this folder and run:
+
+   npm install
+   npm run dev
+
+Then open http://localhost:5173 in your browser!
+
+═══════════════════════════════════════════════════════════════
+
+Happy Coding! May your XP be plentiful! 🎮✨
+
+═══════════════════════════════════════════════════════════════

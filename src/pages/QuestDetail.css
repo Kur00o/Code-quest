@@ -1,0 +1,234 @@
+.quest-detail-page {
+  min-height: 100vh;
+  background: var(--dark-bg);
+}
+
+.quest-detail-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.quest-detail-header {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  padding: 30px;
+  margin-bottom: 30px;
+  position: relative;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.back-button {
+  margin-bottom: 20px;
+}
+
+.quest-header-content {
+  text-align: center;
+}
+
+.quest-detail-title {
+  font-size: 32px;
+  color: var(--gold);
+  text-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
+  margin-bottom: 15px;
+}
+
+.quest-header-meta {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 12px;
+}
+
+.quest-category {
+  padding: 6px 12px;
+  background: var(--purple);
+  border: 2px solid var(--blue);
+  color: var(--text-light);
+}
+
+.quest-difficulty,
+.quest-time,
+.quest-xp-reward {
+  color: var(--text-light);
+}
+
+.completed-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 10px 20px;
+  background: var(--mint);
+  color: var(--dark-bg);
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 217, 163, 0.5);
+}
+
+.quest-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.quest-story-section,
+.quest-objectives-section,
+.quest-info-section,
+.quest-action-section {
+  background: var(--dark-panel);
+  border: 4px solid var(--purple);
+  padding: 25px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+}
+
+.section-title {
+  font-size: 18px;
+  color: var(--gold);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-icon {
+  font-size: 24px;
+}
+
+.npc-dialogue-box {
+  background: var(--dark-bg);
+  border: 3px solid var(--blue);
+  padding: 25px;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.npc-avatar-large {
+  font-size: 64px;
+  flex-shrink: 0;
+}
+
+.dialogue-content {
+  flex: 1;
+}
+
+.dialogue-text {
+  font-size: 12px;
+  color: var(--text-light);
+  line-height: 1.8;
+}
+
+.objectives-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.objective-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 15px;
+  background: var(--dark-bg);
+  border-left: 4px solid var(--mint);
+}
+
+.objective-checkbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--mint);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--mint);
+  flex-shrink: 0;
+}
+
+.objective-text {
+  font-size: 11px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.info-card {
+  background: var(--dark-bg);
+  border: 3px solid var(--purple);
+  padding: 20px;
+  text-align: center;
+}
+
+.info-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.info-label {
+  font-size: 9px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.info-value {
+  font-size: 16px;
+  color: var(--text-light);
+}
+
+.quest-action-section {
+  text-align: center;
+}
+
+.pixel-button.large {
+  font-size: 16px;
+  padding: 20px 40px;
+}
+
+.quest-warning {
+  margin-top: 20px;
+  font-size: 10px;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.warning-icon {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .quest-detail-title {
+    font-size: 20px;
+  }
+
+  .quest-header-meta {
+    font-size: 10px;
+    gap: 10px;
+  }
+
+  .npc-dialogue-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .completed-badge {
+    position: static;
+    display: inline-block;
+    margin-top: 15px;
+  }
+}
